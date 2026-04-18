@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\unn\programming\c++\unn\poly\runtime\CMakeFiles\bb77502601702a30106aedfc0d729b27\PACKAGE_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9D64AB3F-32A0-38A5-A7F3-A281F1E29F7A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

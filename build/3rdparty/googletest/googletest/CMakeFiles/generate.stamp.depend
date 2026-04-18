@@ -1,0 +1,16 @@
+# CMake generation dependency list for this directory.
+D:/unn/programming/c++/unn/CalcTree/3rdparty/googletest/googletest/CMakeLists.txt
+D:/unn/programming/c++/unn/CalcTree/3rdparty/googletest/googletest/cmake/Config.cmake.in
+D:/unn/programming/c++/unn/CalcTree/3rdparty/googletest/googletest/cmake/gtest.pc.in
+D:/unn/programming/c++/unn/CalcTree/3rdparty/googletest/googletest/cmake/gtest_main.pc.in
+D:/unn/programming/c++/unn/CalcTree/3rdparty/googletest/googletest/cmake/internal_utils.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/BasicConfigVersion-AnyNewerVersion.cmake.in
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CMakePackageConfigHelpers.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CheckCSourceCompiles.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CheckIncludeFile.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CheckLibraryExists.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/FindPackageMessage.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/FindThreads.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/WriteBasicConfigVersionFile.cmake

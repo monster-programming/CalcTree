@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/unn/programming/c++/unn/poly/runtime/cmake_install.cmake",
+		"D:/unn/programming/c++/unn/poly/runtime/runtime/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

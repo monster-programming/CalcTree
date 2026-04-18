@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/unn/programming/c++/unn/CalcTree/build/cmake_install.cmake",
+		"D:/unn/programming/c++/unn/CalcTree/build/3rdparty/googletest/cmake_install.cmake",
+		"D:/unn/programming/c++/unn/CalcTree/build/3rdparty/googletest/googlemock/cmake_install.cmake",
+		"D:/unn/programming/c++/unn/CalcTree/build/3rdparty/googletest/googletest/cmake_install.cmake",
+		"D:/unn/programming/c++/unn/CalcTree/build/src/cmake_install.cmake",
+		"D:/unn/programming/c++/unn/CalcTree/build/tests/cmake_install.cmake",
+		"D:/unn/programming/c++/unn/CalcTree/build/parserTree/cmake_install.cmake",
+		"D:/unn/programming/c++/unn/CalcTree/build/main/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

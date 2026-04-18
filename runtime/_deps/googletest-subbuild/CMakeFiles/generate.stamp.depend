@@ -1,0 +1,22 @@
+# CMake generation dependency list for this directory.
+D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/4.1.1/CMakeSystem.cmake
+D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeLists.txt
+D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/googletest-populate-prefix/tmp/googletest-populate-mkdirs.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CMakeDetermineSystem.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CMakeGenericSystem.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CMakeInitializeConfigs.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CMakeSystem.cmake.in
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CMakeSystemSpecificInformation.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CMakeSystemSpecificInitialize.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/ExternalProject.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/ExternalProject/PatchInfo.txt.in
+D:/unn/programming/cmake/share/cmake-4.1/Modules/ExternalProject/RepositoryInfo.txt.in
+D:/unn/programming/cmake/share/cmake-4.1/Modules/ExternalProject/UpdateInfo.txt.in
+D:/unn/programming/cmake/share/cmake-4.1/Modules/ExternalProject/cfgcmd.txt.in
+D:/unn/programming/cmake/share/cmake-4.1/Modules/ExternalProject/download.cmake.in
+D:/unn/programming/cmake/share/cmake-4.1/Modules/ExternalProject/extractfile.cmake.in
+D:/unn/programming/cmake/share/cmake-4.1/Modules/ExternalProject/mkdirs.cmake.in
+D:/unn/programming/cmake/share/cmake-4.1/Modules/ExternalProject/shared_internal_commands.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/Platform/Windows-Initialize.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/Platform/Windows.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/Platform/WindowsPaths.cmake

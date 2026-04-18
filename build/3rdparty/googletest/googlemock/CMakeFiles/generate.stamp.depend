@@ -1,0 +1,10 @@
+# CMake generation dependency list for this directory.
+D:/unn/programming/c++/unn/CalcTree/3rdparty/googletest/googlemock/CMakeLists.txt
+D:/unn/programming/c++/unn/CalcTree/3rdparty/googletest/googlemock/cmake/gmock.pc.in
+D:/unn/programming/c++/unn/CalcTree/3rdparty/googletest/googlemock/cmake/gmock_main.pc.in
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CheckCSourceCompiles.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CheckIncludeFile.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CheckLibraryExists.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/FindPackageMessage.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/FindThreads.cmake

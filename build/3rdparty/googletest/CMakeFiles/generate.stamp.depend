@@ -1,0 +1,4 @@
+# CMake generation dependency list for this directory.
+D:/unn/programming/c++/unn/CalcTree/3rdparty/googletest/CMakeLists.txt
+D:/unn/programming/cmake/share/cmake-4.1/Modules/CMakeDependentOption.cmake
+D:/unn/programming/cmake/share/cmake-4.1/Modules/GNUInstallDirs.cmake

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate"
+		},
+		{
+			"file" : "D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/b692ea91eea712fcf75d2d0c65b3a610/googletest-populate.rule"
+		},
+		{
+			"file" : "D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/5353a100d478a023c140420757cfddab/googletest-populate-complete.rule"
+		},
+		{
+			"file" : "D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/064a75d2342c189f83110ba053e66967/googletest-populate-build.rule"
+		},
+		{
+			"file" : "D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/064a75d2342c189f83110ba053e66967/googletest-populate-configure.rule"
+		},
+		{
+			"file" : "D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/064a75d2342c189f83110ba053e66967/googletest-populate-download.rule"
+		},
+		{
+			"file" : "D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/064a75d2342c189f83110ba053e66967/googletest-populate-install.rule"
+		},
+		{
+			"file" : "D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/064a75d2342c189f83110ba053e66967/googletest-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/064a75d2342c189f83110ba053e66967/googletest-populate-patch.rule"
+		},
+		{
+			"file" : "D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/064a75d2342c189f83110ba053e66967/googletest-populate-test.rule"
+		},
+		{
+			"file" : "D:/unn/programming/c++/unn/poly/build/_deps/googletest-subbuild/CMakeFiles/064a75d2342c189f83110ba053e66967/googletest-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest-populate"
+		],
+		"name" : "googletest-populate"
+	}
+}
