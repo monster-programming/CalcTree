@@ -9,6 +9,10 @@ class Var : public Expr {
 public:
 	Var(string _name) : name(_name) {};
 	string getName() override;
+	TYPE getType() override;
+
+	Expr* Left() override;
+	Expr* Right() override;
 
 	double accept(Visitor* v) override;
 };

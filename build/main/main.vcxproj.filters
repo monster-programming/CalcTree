@@ -6,13 +6,11 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
+    <CustomBuild Include="D:\unn\programming\c++\unn\CalcTree\main\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
     <Filter Include="Source Files">
       <UniqueIdentifier>{2EF4449C-0CA0-366A-8012-44197306CF24}</UniqueIdentifier>
     </Filter>
-  </ItemGroup>
-  <ItemGroup>
-    <CustomBuild Include="D:\unn\programming\c++\unn\CalcTree\main\CMakeLists.txt">
-      <Filter>Source Files</Filter>
-    </CustomBuild>
   </ItemGroup>
 </Project>

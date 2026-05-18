@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\unn\programming\c++\unn\CalcTree\build\CMakeFiles\d362ba421a054a9c7b70acef75a89c6d\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{8FC32E91-ED65-3FD8-A695-C1778D2D67A7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

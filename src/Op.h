@@ -10,10 +10,11 @@ class Op :public Expr {
 	Expr* right;
 public:
 	Op(string _op, Expr* l, Expr* r);
-	Expr* Left();
-	Expr* Right();
+	Expr* Left() override;
+	Expr* Right() override;
 	string getOp();
 
 	string getName() override;
+	TYPE getType() override;
 	double accept(Visitor* v) override;
 };

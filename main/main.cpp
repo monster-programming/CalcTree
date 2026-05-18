@@ -4,10 +4,11 @@
 #include "antlr4-runtime.h"
 #include "calcLexer.h"
 #include "calcParser.h"
+#include "IterCalc.h"
 #include <iostream>
 
 int main() {
-	string val = "x = 0; i = 0; while i < 5 do x = x + i; i = i + 1; end; x;";
+	string val = "count = 0; i = 0; while 5 > i do count = count + i; i = i + 1; end; count;";
 
 	antlr4::ANTLRInputStream input(val);
 	calcLexer lexer(&input);
@@ -24,8 +25,10 @@ int main() {
 		Calc calcV;
 
 		PrintVisitor pv;
+
+		IterCalc ic;
 		
-		double res = expr->accept(&calcV);
+		double res = ic.calc(expr);
 
 		cout << res;
 	}

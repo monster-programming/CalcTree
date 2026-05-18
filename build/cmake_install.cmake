@@ -35,6 +35,7 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
   include("D:/unn/programming/c++/unn/CalcTree/build/3rdparty/googletest/cmake_install.cmake")
+  include("D:/unn/programming/c++/unn/CalcTree/build/set/cmake_install.cmake")
   include("D:/unn/programming/c++/unn/CalcTree/build/src/cmake_install.cmake")
   include("D:/unn/programming/c++/unn/CalcTree/build/tests/cmake_install.cmake")
   include("D:/unn/programming/c++/unn/CalcTree/build/parserTree/cmake_install.cmake")

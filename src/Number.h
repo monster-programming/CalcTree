@@ -8,5 +8,10 @@ public:
 	Number(double _val);
 	double getVal();
 	string getName() override;
+	TYPE getType() override;
+
+	Expr* Left() override;
+	Expr* Right() override;
+
 	double accept(Visitor* v) override;
 };

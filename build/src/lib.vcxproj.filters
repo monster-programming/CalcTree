@@ -7,6 +7,9 @@
     <ClCompile Include="D:\unn\programming\c++\unn\CalcTree\src\CreateTree.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="D:\unn\programming\c++\unn\CalcTree\src\IterCalc.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="D:\unn\programming\c++\unn\CalcTree\src\Number.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -28,6 +31,12 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="D:\unn\programming\c++\unn\CalcTree\src\Expr.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\unn\programming\c++\unn\CalcTree\src\HTable.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\unn\programming\c++\unn\CalcTree\src\IterCalc.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="D:\unn\programming\c++\unn\CalcTree\src\Node.h">

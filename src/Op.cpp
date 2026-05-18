@@ -11,6 +11,8 @@ string Op::getOp() { return op; }
 
 string Op::getName() { return op; }
 
+TYPE Op::getType() { return OP; }
+
 double Op::accept(Visitor* v) {
 	return v->visitOp(this);
 }

@@ -9,7 +9,7 @@ set(gtest_force_shared_crt ON CACHE BOOL "" FORCE)
 add_subdirectory(3rdparty/googletest)
 enable_testing()
 
-
+add_subdirectory(set)
 add_subdirectory(src)
 add_subdirectory(tests)
 add_subdirectory(parserTree)
